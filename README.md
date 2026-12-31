@@ -38,7 +38,7 @@ Here are various photos of the project:
 | ESP-32 C3 | Microcontroller that displays text to the screen | $3.59 | https://www.aliexpress.us/item/3256808618948525.html |
 | 1.3 in OLED screen | Displays whatever the ESP-32 outputs | $6.99 | https://www.amazon.com/dp/B0HFSCMGWD |
 | Tactile switches | Changes what text is being displayed (only need 2 but this is cheapest on ali)| $2.10 | https://www.aliexpress.us/item/3256811553913650.html |
-| JST Connector | For plugging in battery|  |  |
+| JST Connector | For plugging in battery (only need one but this is cheapest on ali)| $3.81 |https://www.aliexpress.us/item/3256811707424311.html |
  500 milliamp lipo battery | For powering the device| $7.99| https://www.amazon.com/Winfox-Rechargeable-Connector-Bluetooth-Portable/dp/B0GDQLLF12 |
  PCB| Connects everything together! |  | jlcpcb.com |
 
