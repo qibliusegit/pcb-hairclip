@@ -42,7 +42,8 @@ Here are various photos of the project:
 | JST Connector | For plugging in battery (only need one but this is cheapest on ali)| $3.81 |https://www.aliexpress.us/item/3256811707424311.html |
  500 milliamp lipo battery | For powering the device| $7.99| https://www.amazon.com/Winfox-Rechargeable-Connector-Bluetooth-Portable/dp/B0GDQLLF12 |
  PCB| Connects everything together! | $6.32 | jlcpcb.com |
- Total Cost | N/A | $30.80 | N/A |
+ Solder | For connecting everything to the PCB (I own a soldering iron but not solder) | $5.99 | https://www.amazon.com/Twocorn-no-wash-tin-Lead-Electric-Soldering/dp/B0CP7QHFL6 |
+ Total Cost | N/A | $36.79 | N/A |
  <img width="487" height="406" alt="image" src="https://github.com/user-attachments/assets/32db9e7f-704c-4966-b492-334d7dc42dd0" />
  
 
