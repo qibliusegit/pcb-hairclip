@@ -1250,7 +1250,7 @@
 		)
 	)
 	(label "VCC"
-		(at 170.18 97.79 180)
+		(at 170.18 100.33 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1290,7 +1290,7 @@
 		(uuid "3124307c-a246-41fe-b06f-f8001064c68c")
 	)
 	(label "GND"
-		(at 170.18 95.25 180)
+		(at 170.18 102.87 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1300,7 +1300,7 @@
 		(uuid "392da9dc-fa3f-45ce-b4bf-5887fb818ee2")
 	)
 	(label "SCL"
-		(at 170.18 100.33 180)
+		(at 170.18 97.79 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1340,7 +1340,7 @@
 		(uuid "7b075125-820f-48b8-bef9-acd3624a0fbd")
 	)
 	(label "SDA"
-		(at 170.18 102.87 180)
+		(at 170.18 95.25 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1569,7 +1569,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 170.18 95.25 270)
+		(at 170.18 102.87 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1580,7 +1580,7 @@
 		(fields_autoplaced yes)
 		(uuid "552a636e-4990-4b89-b237-bd3c00becc71")
 		(property "Reference" "#PWR01"
-			(at 163.83 95.25 0)
+			(at 163.83 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1591,7 +1591,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 166.37 95.2499 90)
+			(at 166.37 102.8699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1602,7 +1602,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 170.18 95.25 0)
+			(at 170.18 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1613,7 +1613,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 170.18 95.25 0)
+			(at 170.18 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1624,7 +1624,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 170.18 95.25 0)
+			(at 170.18 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
