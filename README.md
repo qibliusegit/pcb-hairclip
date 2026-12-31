@@ -14,13 +14,14 @@ This is my first time making a full PCB! It's something I've been meaning to do 
 
 ---
 Here are various photos of the project:
-<img width="795" height="523" alt="image" src="https://github.com/user-attachments/assets/ee61464a-cdaa-49b2-9404-f2b0112e256a" />
+<img width="1160" height="842" alt="image" src="https://github.com/user-attachments/assets/0b67459e-25a7-4a8e-9828-5c7f914144f5" />
 
-<img width="835" height="504" alt="image" src="https://github.com/user-attachments/assets/b602c36e-5caf-4e2d-aa2f-d8a748c92122" />
+<img width="920" height="610" alt="image" src="https://github.com/user-attachments/assets/299be54f-7210-4f07-8725-16c8983d907b" />
 
 <img width="921" height="657" alt="image" src="https://github.com/user-attachments/assets/fa9f10d8-b7b5-4daf-8fbb-3087e63cfa40" />
 
-<img width="774" height="733" alt="image" src="https://github.com/user-attachments/assets/4366d190-4e06-41e4-9f6e-9624b10d8be5" />
+<img width="729" height="825" alt="image" src="https://github.com/user-attachments/assets/e2abcfbd-6074-4446-b554-6a81535ae471" />
+
 
 
 
@@ -41,7 +42,9 @@ Here are various photos of the project:
 | JST Connector | For plugging in battery (only need one but this is cheapest on ali)| $3.81 |https://www.aliexpress.us/item/3256811707424311.html |
  500 milliamp lipo battery | For powering the device| $7.99| https://www.amazon.com/Winfox-Rechargeable-Connector-Bluetooth-Portable/dp/B0GDQLLF12 |
  PCB| Connects everything together! | $6.32 | jlcpcb.com |
+ Total Cost | N/A | $30.80 | N/A |
  <img width="487" height="406" alt="image" src="https://github.com/user-attachments/assets/32db9e7f-704c-4966-b492-334d7dc42dd0" />
+ 
 
 
 ---
