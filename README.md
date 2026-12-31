@@ -40,7 +40,9 @@ Here are various photos of the project:
 | Tactile switches | Changes what text is being displayed (only need 2 but this is cheapest on ali)| $2.10 | https://www.aliexpress.us/item/3256811553913650.html |
 | JST Connector | For plugging in battery (only need one but this is cheapest on ali)| $3.81 |https://www.aliexpress.us/item/3256811707424311.html |
  500 milliamp lipo battery | For powering the device| $7.99| https://www.amazon.com/Winfox-Rechargeable-Connector-Bluetooth-Portable/dp/B0GDQLLF12 |
- PCB| Connects everything together! |  | jlcpcb.com |
+ PCB| Connects everything together! | $6.32 | jlcpcb.com |
+ <img width="487" height="406" alt="image" src="https://github.com/user-attachments/assets/32db9e7f-704c-4966-b492-334d7dc42dd0" />
+
 
 ---
 Made by Dhruv Ra(vinuthala), funded by [Forge](forge.hackclub.com).
